@@ -1,0 +1,22 @@
+"medicine_id";"name";"manufacturer";"category_id";"supplier_id";"price";"quantity_in_stock";"expiry_date";"reorder_level"
+1;"Paracetamol 500mg Tablet";"ABC Pharma";1;1;2.5;248;"2026-12-31";50
+2;"Ibuprofen 200mg Tablet";"MedLife";1;2;3.0;150;"2025-11-30";40
+3;"Vitamin C Updated";"HealthCare Ltd";1;1;7.5;30;"2026-08-01";12
+4;"Amoxicillin 500mg Capsule";"HealWell";5;3;8.0;100;"2025-09-30";25
+5;"Cetirizine 10mg Tablet";"AllerFree";14;4;3.5;180;"2026-03-31";40
+6;"Antacid Suspension 170ml";"GastroCare";13;2;5.0;90;"2025-08-20";20
+7;"Insulin Injection 10ml";"LifeCare";3;5;25.0;60;"2025-06-30";15
+8;"Vitamin D3 60000 IU Capsule";"NutriMed";20;6;10.0;140;"2027-01-31";30
+9;"Multivitamin Syrup 200ml";"NutriMed";2;6;6.5;110;"2026-05-15";25
+10;"Skin Ointment 15g";"DermaPlus";4;7;7.5;80;"2025-12-31";20
+11;"Eye Drops 10ml";"VisionCare";6;8;3.2;70;"2025-07-31";15
+12;"Ear Drops 10ml";"HearWell";6;9;3.8;60;"2025-09-30";15
+13;"Nasal Spray 10ml";"BreatheEasy";10;10;5.5;75;"2026-01-31";20
+14;"Blood Pressure Control 5mg";"CardioPlus";16;11;12.0;90;"2026-06-30";25
+15;"Antibiotic Injection 1g";"InfectoStop";11;12;30.0;50;"2025-04-30";10
+16;"Antifungal Cream 20g";"FungiClear";19;13;9.0;65;"2025-11-30";15
+17;"Antiseptic Lotion 100ml";"SafeSkin";17;14;4.8;95;"2026-02-28";20
+18;"Cough Lozenges (Strip of 10)";"ThroatCare";1;15;2.2;210;"2026-09-30";60
+19;"Iron Supplement Tablet";"NutriMed";20;16;6.0;130;"2027-03-31";30
+20;"ORS Sachet 21g";"HydraPlus";1;17;1.5;250;"2026-12-31";70
+21;"Vitamin C";"HealthCare Ltd";1;1;5.0;50;"2026-05-01";10
